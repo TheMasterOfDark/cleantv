@@ -1,0 +1,52 @@
+name: Bug report
+description: Something does not work — launcher, dock, weather, screensaver
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please fill in the details below — without the TV model and Android version we often cannot reproduce the problem.
+  - type: input
+    id: tv-model
+    attributes:
+      label: TV / box model
+      description: "Brand and model, e.g. Samsung TU7100, Xiaomi Mi Box S"
+      placeholder: e.g. Xiaomi Mi Box S
+    validations:
+      required: true
+  - type: input
+    id: android-version
+    attributes:
+      label: Android version
+      description: "Settings → About → Android version"
+      placeholder: e.g. Android 11
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CleanTV version
+      description: "See Releases page"
+      placeholder: e.g. 1.0
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: "Steps to reproduce and what you expected instead"
+      placeholder: |
+        1. Open launcher
+        2. Press ...
+        3. ...
+        Expected: ... Actual: ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots / logs
+      description: "If you have adb access: adb logcat -d | grep cleantv"
+    validations:
+      required: false
