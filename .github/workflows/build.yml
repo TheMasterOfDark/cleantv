@@ -58,5 +58,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          cp app/build/outputs/apk/release/app-release.apk "cleantv-${VERSION}.apk"
           gh release create "${GITHUB_REF_NAME}" --title "CleanTV ${GITHUB_REF_NAME}" --generate-notes || true
-          gh release upload "${GITHUB_REF_NAME}" app/build/outputs/apk/release/*.apk --clobber
+          gh release upload "${GITHUB_REF_NAME}" "cleantv-${VERSION}.apk" --clobber
