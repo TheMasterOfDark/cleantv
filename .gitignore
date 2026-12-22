@@ -12,6 +12,11 @@ local.properties
 .DS_Store
 Thumbs.db
 
+# Signing keys
+*.keystore
+*.jks
+keystore.jks
+
 # APK artifacts
 *.apk
 !tools/*.apk

@@ -1,5 +1,11 @@
 # CleanTV — чистый лаунчер для Android TV
 
+[![Build APK](https://github.com/TheMasterOfDark/cleantv/actions/workflows/build.yml/badge.svg)](https://github.com/TheMasterOfDark/cleantv/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/TheMasterOfDark/cleantv)](https://github.com/TheMasterOfDark/cleantv/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**→ [Скачать APK (Releases)](https://github.com/TheMasterOfDark/cleantv/releases/latest) ←**
+
 Минималистичный home-лаунчер для телевизоров и ТВ-приставок на Android: только
 ваши приложения, никаких рекламных баннеров и предустановленного мусора от
 производителя.
