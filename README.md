@@ -83,6 +83,14 @@ app/src/main/java/com/cleantv/home/
   Prefs.java              — SharedPreferences-обёртка
 ```
 
+## Поддержка
+
+Нашли баг или нужна фича?
+
+- **Баг** → [Issues → Bug report](https://github.com/TheMasterOfDark/cleantv/issues/new?template=bug_report.yml) — там форма: модель ТВ, версия Android, шаги воспроизведения.
+- **Идея** → [Issues → Feature request](https://github.com/TheMasterOfDark/cleantv/issues/new?template=feature_request.yml)
+- **Вопрос/обсуждение** → [Discussions](https://github.com/TheMasterOfDark/cleantv/discussions)
+
 ## Лицензия
 
 MIT — см. [LICENSE](LICENSE).
